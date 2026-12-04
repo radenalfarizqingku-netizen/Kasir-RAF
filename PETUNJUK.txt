@@ -1,0 +1,14 @@
+KASIRKU ANDROID
+
+Folder ini adalah proyek Android untuk membungkus aplikasi KasirKu HTML menjadi aplikasi Android.
+
+CARA MEMBANGUN APK MELALUI GITHUB:
+1. Ekstrak ZIP ini.
+2. Unggah ISI folder KasirKuAndroid (bukan folder luarnya) ke repository GitHub Kasir-Raden.
+3. Pastikan folder .github/workflows ikut terunggah.
+4. Buka tab Actions pada repository GitHub.
+5. Pilih workflow "Build KasirKu APK" lalu tekan Run workflow.
+6. Setelah proses selesai, buka hasil workflow dan unduh artifact "KasirKu-APK".
+7. Ekstrak artifact ZIP tersebut. File app-debug.apk adalah APK yang dipasang di Android.
+
+Catatan: ini APK debug untuk uji coba, belum APK rilis bertanda tangan untuk distribusi publik.
